@@ -6,11 +6,13 @@ which is protected and private variable in python
 # Protected keyword denote in Single underscore(_protected) : - Use in globally
 
 '''
-_Email = "rtbosa@gamil.com" # Protected  
-__password = "00000000@#D" # Private 
+class user :
+ _email = "rtbosa@gamil.com" # Protected  
+ __password = "00000000@#D" # Private 
 
-def show (self):
-    print("User Email id is :- ", self._Email)
+ def show (self):
+    print("User Email id is :- ", self._email)
     print("User Password is :- ", self.__password)
-
     
+obj = user()
+obj.show()  
